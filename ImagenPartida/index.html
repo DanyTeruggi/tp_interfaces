@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+<div id="gameContainer">
+    <div id="gameInfo">
+        <h2>Puzzle de Imagen</h2>
+        <div id="timer">Tiempo: <span id="timeLeft">10</span> segundos</div>
+        <button id="restartBtn">Reiniciar Juego</button>
+        <div id="gameStatus"></div>
+    </div>
+    
+    <div id="canvasContainer">
+        <div class="canvasSection">
+            <h3>Puzzle Cuadrantes (4 piezas)</h3>
+            <canvas id="myCanvas" width="500" height="500" style="border:1px solid #000000;">
+            </canvas>
+        </div>
+        
+        <div class="canvasSection">
+            <h3>Puzzle Pizza (6 piezas)</h3>
+            <canvas id="pizzaCanvas" width="500" height="500" style="border:1px solid #000000;">
+            </canvas>
+        </div>
+    </div>
+</div>
+
+<script src="img.js"></script>
+
+</body>
+</html>

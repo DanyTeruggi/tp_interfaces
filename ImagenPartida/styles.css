@@ -1,0 +1,125 @@
+#gameContainer {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#canvasContainer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.canvasSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.canvasSection h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+    font-size: 18px;
+}
+
+#gameInfo {
+    margin-bottom: 20px;
+}
+
+#timer {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin: 10px 0;
+}
+
+#timer.warning {
+    color: #ff6b35;
+    animation: pulse 1s infinite;
+}
+
+#timer.danger {
+    color: #ff0000;
+    animation: pulse 0.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+#restartBtn {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#restartBtn:hover {
+    background-color: #45a049;
+}
+
+#restartBtn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#gameStatus {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+    min-height: 25px;
+}
+
+.victory {
+    color: #4CAF50;
+    animation: bounce 0.6s ease-in-out;
+}
+
+.defeat {
+    color: #ff0000;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+#myCanvas {
+    margin-top: 10px;
+}
+
+#pizzaCanvas {
+    margin-top: 10px;
+    cursor: default;
+    user-select: none;
+}
+
+@media (max-width: 1100px) {
+    #canvasContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .canvasSection {
+        margin-bottom: 20px;
+    }
+}
